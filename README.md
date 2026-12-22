@@ -26,9 +26,9 @@ The loader replaces the eight tables' contents in a single transaction. Use a de
 Delivered orders only for sales and repeat purchase metrics. Merchandise GMV is item price, excluding freight; payments are separate and may include freight. Neither is profit or Olist revenue. Preaggregate one-to-many tables before joining to prevent fan-out. Repeat customers use customer_unique_id. RFM uses the day after the last delivered purchase as reference, with relative quintiles and deterministic tie-breaking. Delivery delay compares calendar dates, not midnight timestamps. Reviews are averaged per order before analysis. Partial months and observational associations require caution.
 
 ## Results
-[![CI](https://github.com/matheusmartinez776/sql-data-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/matheusmartinez776/sql-data-analytics/actions/workflows/ci.yml)
+[![CI](https://github.com/matheus-martinez-oliveira/sql-data-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/matheus-martinez-oliveira/sql-data-analytics/actions/workflows/ci.yml)
 
-[Verified CI run](https://github.com/matheusmartinez776/sql-data-analytics/actions/runs/49046505965): eight tables loaded, integrity checks passed and all analytical queries executed. [Download TSV results](https://github.com/matheusmartinez776/sql-data-analytics/actions/runs/49046505965/artifacts/16647895224) (retention and sign-in apply). No real credentials are committed.
+[Verified CI run](https://github.com/matheus-martinez-oliveira/sql-data-analytics/actions/runs/49046505965): eight tables loaded, integrity checks passed and all analytical queries executed. [Download TSV results](https://github.com/matheus-martinez-oliveira/sql-data-analytics/actions/runs/49046505965/artifacts/16647895224) (retention and sign-in apply). No real credentials are committed.
 
 | KPI | Result |
 |---|---:|
@@ -56,7 +56,7 @@ LAG retrieves the preceding observed month; growth is now reported only for cons
 
 ## Visualizations
 
-Static SVG charts generated from the [verified corrected run](https://github.com/matheusmartinez776/sql-data-analytics/actions/runs/49047051068). Monthly chart covers January 2017–August 2018, excluding sparse 2016 observations.
+Static SVG charts generated from the [verified corrected run](https://github.com/matheus-martinez-oliveira/sql-data-analytics/actions/runs/49047051068). Monthly chart covers January 2017–August 2018, excluding sparse 2016 observations.
 
 ![monthly-gmv](docs/charts/monthly-gmv.svg)
 
